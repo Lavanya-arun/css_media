@@ -18,7 +18,8 @@ flex direction: row;
 @media(max-width: 1032px){ 
     .box{
     width: 100%;
-    display: flex row;
+    display: flex;
+    flex-direction: row;
 }
 }   
 @media(max-width: 924px){ 
